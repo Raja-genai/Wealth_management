@@ -1,4 +1,4 @@
-#AI-Powered Personal Finance Management App
+## AI-Powered Personal Finance Management App
 
 Welth is a full-stack personal finance management application for iOS and Android, built with React Native, Expo, and Supabase.
 
